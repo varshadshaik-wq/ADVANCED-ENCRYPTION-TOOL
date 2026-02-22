@@ -47,3 +47,6 @@ The application includes a **user-friendly GUI** using Python's `tkinter`, makin
 ---
 # Output
 
+<img width="1903" height="1013" alt="Image" src="https://github.com/user-attachments/assets/25ff5cf5-be27-43ce-bce0-f5e065864dbf" />
+
+<img width="1917" height="1020" alt="Image" src="https://github.com/user-attachments/assets/47ff8655-c326-42d6-a4f2-92eaeb649be7" />
